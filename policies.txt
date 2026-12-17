@@ -1,0 +1,9 @@
+Missing item: refund the price of the missing item.
+
+Damaged or spoiled item: send a replacement for that item.
+
+Late delivery: if the order was more than 30 minutes late, refund the delivery fee.
+
+Time limit: complaints raised more than 24 hours after delivery are rejected.
+
+Human review: send to a human if the amount is above 500 rupees, the customer has 3 or more past refunds, or the complaint is unclear.
